@@ -1,4 +1,3 @@
-## Hi there 👋
 ## Hi, I'm Manny 👋
 
 Security Engineer | Vulnerability Management | Infrastructure Security | Hybrid Cloud Security | Observability & Detection Engineering
