@@ -1,7 +1,7 @@
 ## Hi there 👋
 ## Hi, I'm Manny 👋
 
-IT Systems Administrator transitioning into Cybersecurity.
+Security Engineer | Vulnerability Management | Infrastructure Security | Hybrid Cloud Security | Observability & Detection Engineering
 
 ## 🔧 Skills
 - Azure (Conditional Access, Identity)
