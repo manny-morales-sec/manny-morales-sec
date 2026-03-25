@@ -1,16 +1,19 @@
 ## Hi there 👋
+## Hi, I'm Manny 👋
 
-<!--
-**manny-morales-sec/manny-morales-sec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Systems Administrator transitioning into Cybersecurity.
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Azure (Conditional Access, Identity)
+- Linux Administration
+- Endpoint Security (EDR)
+- Vulnerability Management
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧪 Projects
+- 🔐 Endpoint Security Lab 
+- ☁️ Azure VPN Access Control
+- 🖥️ Homelab with Proxmox
+
+## 📫 Contact
+- LinkedIn: https://www.linkedin.com/in/manny-morales2026/
+
